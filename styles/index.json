@@ -1,8 +1,8 @@
 {
   "format": "dop-style-index/1",
   "name": "Do Polish 공식 기관 스타일",
-  "source": "NKIS(국가정책연구포털) 공개 발간본에서 qwen 관찰 → 코드 게이트 → Claude haiku·sonnet·opus 검증 → 시험 문서 오탐 검사로 만든 규칙. 기관마다 공통 형식 6개로 묶고, 그 형식 발간본에서 1천 줄당 2번 넘게 걸리는 규칙(기관 규칙·공통 규칙)은 강제 대신 참고로 둔다",
-  "updated": "2026-11-21T09:31:38.948Z",
+  "source": "NKIS(국가정책연구포털) 공개 발간본에서 qwen 관찰 → 코드 게이트 → Claude haiku·sonnet·opus 검증 → 시험 문서 오탐 검사로 만든 규칙. 기관마다 공통 형식 6개로 묶고, 그 형식 발간본에서 1천 줄당 2번 넘게 걸리는 규칙(기관 규칙·공통 규칙)은 강제 대신 참고로 둔다. 일부 형식(한국환경연구원 연구보고서·브리프·이슈)은 2021년 이후 발간본에서 dop가 배운 끝맺음·표기 규칙과 원문 예문도 담는다",
+  "updated": "2026-11-28T16:14:50.535Z",
   "packs": [
     {
       "id": "건축공간연구원/동향·통계",
@@ -1542,14 +1542,14 @@
       "id": "한국환경연구원/브리프·이슈",
       "org": "한국환경연구원",
       "docType": "브리프·이슈",
-      "version": 1,
-      "hash": "0191624644ac77013774f65779a7f788414de43ace9846df1ed96d41b8f0ba07",
-      "checkers": 14,
+      "version": 2,
+      "hash": "753277ef1279dd329e0750b4c00f6a754379a440008f377ba0e4484ba8eea785",
+      "checkers": 34,
       "accepted": 43,
-      "nDocs": 149,
+      "nDocs": 349,
       "file": "bundles/2a442120f0709c24.json",
-      "bytes": 35976,
-      "updated": "2026-11-21T09:31:38.948Z"
+      "bytes": 1112152,
+      "updated": "2026-11-28T16:14:50.535Z"
     },
     {
       "id": "한국환경연구원/세미나자료",
@@ -1568,14 +1568,14 @@
       "id": "한국환경연구원/연구보고서",
       "org": "한국환경연구원",
       "docType": "연구보고서",
-      "version": 2,
-      "hash": "5c26c49ffe476f443337555d986164334f23b4b9b3d27b18a72f1fd147cdc9b6",
-      "checkers": 4,
+      "version": 3,
+      "hash": "a8a7ba2b26134cdcb17026b6788b21d7d0d3fc5f8e9aadd1c0e6578d12c1aa86",
+      "checkers": 16,
       "accepted": 20,
-      "nDocs": 69,
+      "nDocs": 312,
       "file": "bundles/ed104e8404a00aa8.json",
-      "bytes": 21872,
-      "updated": "2026-11-21T09:31:38.948Z"
+      "bytes": 1439228,
+      "updated": "2026-11-28T16:14:50.535Z"
     },
     {
       "id": "한국환경연구원/학술지",
